@@ -15,7 +15,7 @@ I build trading systems: exchange connectivity over FIX, real-time pricing and q
 
 | Company | Role | Period |
 |---|---|---|
-| **BTG Pactual** | Software Engineer, Electronic Trading | Nov 2026 – Present |
+| **BTG Pactual** | Senior software Engineer, Electronic Trading | Nov 2026 – Present |
 | **Itaú Unibanco** | Software Engineer, Capital Markets (Treasury) | Jan 2026 – Oct 2026 |
 | **Itaú Unibanco** | Data Engineer, Streaming Platform | Aug 2025 – Jan 2026 |
 | **ConectCar** | Data Engineer → Senior Data Engineer | Oct 2023 – Aug 2025 |
