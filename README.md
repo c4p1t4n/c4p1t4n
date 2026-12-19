@@ -1,44 +1,46 @@
-### Hello guys, my name is Léo  
-<div>
-<h4> I love learning everything about technology but I'm mainly passionate about software developement, data engineer and operating systems. </h4>
-<h4>I senior data engineer at <a href="https://conectcar.com/">Conectcar</a></h4>
-</div>
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=c4p1t4n&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=c4p1t4n&layout=compact&langs_count=16&theme=vision-friendly-dark"/>
-</div>
+# Hi, I'm Léo 👋
 
- 
-<div>
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=whit">
- <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
-  
- 
- # Technologies I work
- <div>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=black">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=black">
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
-</div>
- 
- # Contatcs
- 
- <a href="https://dev.to/c4p1t4n"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev-dot-to&logoColor=white"></a>
- <a href="https://www.linkedin.com/in/leo-igor-nunes-de-oliveira-aa43641a5/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=whit"></a>
- <a href="mailto:leoigornunes@protonmail.com"><img src="https://img.shields.io/badge/ProtonMail-8B89CC?style=for-the-badge&logo=protonmail&logoColor=black"></a>
- 
-<!--
-**c4p1t4n/c4p1t4n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer, Electronic Trading at BTG Pactual** · São Paulo, Brazil
 
-Here are some ideas to get you started:
+I build trading systems: exchange connectivity over FIX, real-time pricing and quote distribution, and trade lifecycle for FX, commodities and derivatives. I came from data engineering, so streaming and distributed systems are home turf.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Website](https://leoigornunes.com) · [LinkedIn](https://www.linkedin.com/in/leoigornunes) · [dev.to](https://dev.to/c4p1t4n) · [Email](mailto:leoigornunes@protonmail.com)
+
+## Experience
+
+| Company | Role | Period |
+|---|---|---|
+| **BTG Pactual** | Software Engineer, Electronic Trading | Nov 2026 – Present |
+| **Itaú Unibanco** | Software Engineer, Capital Markets (Treasury) | Jan 2026 – Oct 2026 |
+| **Itaú Unibanco** | Data Engineer, Streaming Platform | Aug 2025 – Jan 2026 |
+| **ConectCar** | Data Engineer → Senior Data Engineer | Oct 2023 – Aug 2025 |
+| **yHub** | Data Engineer | Jan 2022 – Oct 2023 |
+
+- **Electronic trading:** C# applications connected to the exchange via FIX, built alongside the trading desk.
+- **Capital markets:** real-time quote distribution (WebSockets over Redis Pub/Sub), a distributed state machine for the lifecycle of FX and derivatives operations, and event-sourced trade booking.
+- **Data platforms:** an enterprise Kafka platform used by 20+ engineering teams, a DataHub catalog on Kubernetes, and an architecture redesign that cut infrastructure costs by ~75%.
+
+## Tech
+
+- **Languages:** C#, Python, Java (Spring Boot), TypeScript / Node.js, SQL
+- **Markets:** FIX protocol, pricing and quote distribution, order matching, trade lifecycle, parametric VaR
+- **Data and messaging:** Kafka, Redis, PostgreSQL, Airflow
+- **Infrastructure:** AWS, Docker, Kubernetes, Jenkins, Elasticsearch, OpenTelemetry
+
+## Projects
+
+- [**bitcoin_operational_panel**](https://github.com/c4p1t4n/bitcoin_operational_panel): backend that turns Bitcoin node activity into domain events, with an event store and a rule engine (TypeScript, in progress)
+- [**TCC_final**](https://github.com/c4p1t4n/TCC_final): B.Sc. thesis on time-series forecasting with LSTM and GRU models
+- [**bees_data**](https://github.com/c4p1t4n/bees_data): data pipeline with Airflow, Spark and MinIO
+- [**leoigornunes.com**](https://github.com/c4p1t4n/leoigornunes.com): my personal blog, built with Astro
+
+## Education and certifications
+
+- **Insper:** Professional Master's in Economics, 2027 – 2029 (expected)
+- **Insper:** Treasury Operations in Financial Institutions (executive certificate)
+- **SPTech:** B.Sc. in Computer Science, 2021 – 2024
+- **AWS Certified** Solutions Architect – Associate and Developer – Associate
+
+## Talks
+
+Speaker at Serverless Days São Paulo, AWS Community Day and GambiConf.
