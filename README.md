@@ -7,7 +7,6 @@ I build trading systems: exchange connectivity over FIX, real-time pricing and q
 <p>
   <a href="https://www.linkedin.com/in/leoigornunes"><img alt="LinkedIn" src="badges/linkedin.svg"></a>
   <a href="https://leoigornunes.com"><img alt="leoigornunes.com" src="https://img.shields.io/badge/leoigornunes.com-BC52EE?style=for-the-badge&logo=astro&logoColor=white"></a>
-  <a href="https://dev.to/c4p1t4n"><img alt="dev.to" src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
   <a href="mailto:leoigornunes@protonmail.com"><img alt="ProtonMail" src="https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white"></a>
 </p>
 
